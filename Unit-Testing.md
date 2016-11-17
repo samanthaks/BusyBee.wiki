@@ -40,3 +40,5 @@
 * user1 updates task to Complete & Accepted
 * user1 tries to update status after Complete & Accepted
 * a user tries to a different status number
+
+##### Issues From Unit Testing 1 - Positive boundary on weight of package (fixed at demo), email address error where a@a is accepted.
