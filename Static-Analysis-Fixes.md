@@ -28,3 +28,6 @@ fixed: added docstrings, removed bad whitespace, removed unused import, created 
 ### app/__init__.py
 fixed: added docstrings, did not change variable names or format as this was necessary to get testing to work.
 
+
+### tests.py
+fixed: added docstrings, removed trailing whitespace, added final newline, removed unnecessary parentheses, remove unused inputs
