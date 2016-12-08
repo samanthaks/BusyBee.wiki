@@ -13,3 +13,4 @@
         - [User Model](https://github.com/samanthaks/BusyBee/wiki/Static-Analysis-v2.0-user_model.py)
         - [Tests](https://github.com/samanthaks/BusyBee/wiki/Static-Analysis-v2.0-tests.py)
     - [Component Revisions](https://github.com/samanthaks/BusyBee/wiki/Component-Revisions-v2.0)
+    - [Continuous Integration and Branch Coverage](https://github.com/samanthaks/BusyBee/wiki/Continuous-Integration-and-Branch-Coverage)
