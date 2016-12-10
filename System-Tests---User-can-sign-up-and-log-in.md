@@ -49,3 +49,13 @@ A user will create an account with an email, username, password and contact info
     | User presses “Log In”  | Form with username and password input labels and boxes, Sign In and Sign Up submit buttons |
     | User enters username: user5, password: pass5 |          |
     | User submits form by pressing “Sign In” | “User does not exist. Please Sign Up” in red text and red textbox. Navigation buttons are “Home”, “Log in” , “Sign Up” |
+
+
+6. User logs in with valid username: user1 but invalid password: pass2 
+    
+    | Steps                                     | Expected Output                    |
+    |-------------------------------------------|------------------------------------|
+    | User enters website on home page “/”      | Home Page: “Welcome to BusyBee”    |
+    | User presses “Log In”  | Form with username and password input labels and boxes, Sign In and Sign Up submit buttons |
+    | User enters username: user5, password: pass2 |          |
+    | User submits form by pressing “Sign In” | “Wrong password!” in red text and red textbox. Navigation buttons are “Home”, “Log in” , “Sign Up” |
