@@ -10,6 +10,7 @@ A user will create an account with an email, username, password and contact info
     | User submits form by pressing “Sign Up” | Redirected to login page. “Thanks for registering. Please Log In”  in green text and green text box. Navigation buttons are “Home”, “Login”, “Sign Up" |
 
 
+
 2. User signs up with invalid email
 
     | Steps                                     | Expected Output                    |
@@ -18,3 +19,13 @@ A user will create an account with an email, username, password and contact info
     | User presses “Sign Up” in navigation bar  | Form with email, username and password input labels and boxes, Sign In and Sign Up submit buttons. |
     | User enters email: user1@test, username: user1, password: pass1 |          |
     | User submits form by pressing “Sign Up” | “Invalid Email Address” in red text and red text box flashes on screen. |
+
+
+3. User signs up with already registered email
+
+    | Steps                                     | Expected Output                    |
+    |-------------------------------------------|------------------------------------|
+    | User enters website on home page “/”      | Home Page: “Welcome to BusyBee”    |
+    | User presses “Sign Up” in navigation bar  | Form with email, username and password input labels and boxes, Sign In and Sign Up submit buttons. |
+    | User enters email: user1@test.com, username: user1, password: pass1 |          |
+    | User submits form by pressing “Sign Up” | “Email already exists, choose another!” in red text and red text box. Navigation buttons are “Home”, “Login”, “Sign Up” |
