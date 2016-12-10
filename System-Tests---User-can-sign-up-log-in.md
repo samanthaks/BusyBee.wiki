@@ -2,19 +2,19 @@ A user will create an account with an email, username, password and contact info
 
 1. User signs up with valid email: 
 
-| Steps                                     | Expected Output                    |
-|-------------------------------------------|------------------------------------|
-| User enters website on home page “/”      | Home Page: “Welcome to BusyBee”    |
-| User presses “Sign Up” in navigation bar  | Form with email, username and password input labels and boxes, Sign In and Sign Up submit buttons. |
-| User enters email: user1@test.com, username: user1, password: pass1 |          |
-| User submits form by pressing “Sign Up” | Redirected to login page. “Thanks for registering. Please Log In”  in green text and green text box. Navigation buttons are “Home”, “Login”, “Sign Up" |
+    | Steps                                     | Expected Output                    |
+    |-------------------------------------------|------------------------------------|
+    | User enters website on home page “/”      | Home Page: “Welcome to BusyBee”    |
+    | User presses “Sign Up” in navigation bar  | Form with email, username and password input labels and boxes, Sign In and Sign Up submit buttons. |
+    | User enters email: user1@test.com, username: user1, password: pass1 |          |
+    | User submits form by pressing “Sign Up” | Redirected to login page. “Thanks for registering. Please Log In”  in green text and green text box. Navigation buttons are “Home”, “Login”, “Sign Up" |
 
 
 2. User signs up with invalid email
 
-| Steps                                     | Expected Output                    |
-|-------------------------------------------|------------------------------------|
-| User enters website on home page “/”      | Home Page: “Welcome to BusyBee”    |
-| User presses “Sign Up” in navigation bar  | Form with email, username and password input labels and boxes, Sign In and Sign Up submit buttons. |
-| User enters email: user1@test, username: user1, password: pass1 |          |
-| User submits form by pressing “Sign Up” | “Invalid Email Address” in red text and red text box flashes on screen. |
+    | Steps                                     | Expected Output                    |
+    |-------------------------------------------|------------------------------------|
+    | User enters website on home page “/”      | Home Page: “Welcome to BusyBee”    |
+    | User presses “Sign Up” in navigation bar  | Form with email, username and password input labels and boxes, Sign In and Sign Up submit buttons. |
+    | User enters email: user1@test, username: user1, password: pass1 |          |
+    | User submits form by pressing “Sign Up” | “Invalid Email Address” in red text and red text box flashes on screen. |
