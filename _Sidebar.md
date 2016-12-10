@@ -15,7 +15,7 @@
     - [Component Revisions](https://github.com/samanthaks/BusyBee/wiki/Component-Revisions-v2.0)
     - [Continuous Integration and Branch Coverage](https://github.com/samanthaks/BusyBee/wiki/Continuous-Integration-and-Branch-Coverage)
     - System Testing
-        - [User Story: User can sign up/log-in](https://github.com/samanthaks/BusyBee/wiki/System-Tests---User-can-sign-up-log-in)
+        - [User Story: User can sign up/log-in](https://github.com/samanthaks/BusyBee/wiki/System-Tests---User-can-sign-up-and-log-in)
         - [User Story: User can view profile](https://github.com/samanthaks/BusyBee/wiki/System-Tests-User-can-view-profile)
         - [User Story: User (requester) can post a pick up request](https://github.com/samanthaks/BusyBee/wiki/System-Tests-User-(requester)-can-post-a-pick-up-request)
         - [User Story: Requester can delete a request](https://github.com/samanthaks/BusyBee/wiki/System-Tests-Requester-can-delete-a-request)
