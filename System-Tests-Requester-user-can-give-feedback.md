@@ -1,0 +1,1 @@
+A requester will be able to give runner a rating between 1-5 and submitting comments by filling out an optional comment box which is viewable on the runner’s profile
