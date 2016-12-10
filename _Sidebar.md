@@ -16,3 +16,4 @@
     - [Continuous Integration and Branch Coverage](https://github.com/samanthaks/BusyBee/wiki/Continuous-Integration-and-Branch-Coverage)
     - System Testing
         - [User Story: User can sign up/log-in](https://github.com/samanthaks/BusyBee/wiki/System-Tests---User-can-sign-up-log-in)
+        - [User Story: User can view profile](https://github.com/samanthaks/BusyBee/wiki/System-Tests-User-can-view-profile)
