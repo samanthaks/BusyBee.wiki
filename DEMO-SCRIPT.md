@@ -51,12 +51,15 @@ The task requester, in this case user2, must now confirm task completion.  From 
 
 Dennis:
 
-Requester leaving a feedback: A requester can leave a feedback by:
+Dennis:
+
+
+ A user can leave a feedback by:
 
 * Logging into their account via the login tab in the navigation bar. They are redirected to the home page where the “Tasks” tab is available.
-* The requester will then click on the “Tasks” tab which redirects them to the tasks page, “All Tasks” 
+* They will then click on the “Tasks” tab which redirects them to the tasks page, “All Tasks” 
 * They can then view the post they would like to leave a review for by clicking on “View Post”
 * They are then directed to the tasks page which contains all task and author information.
-* User can then click on the “Submit Review for Runner” button which directs them to submit author review page with form for author_rating and author_comment. 
+* User can then click on the “Submit Review for Runner” button or in the case of the runner user, “Submit Review of Author”,  which directs them to submit author review page with form for author_rating and author_comment. 
 * User can then leave a rating of 5 and comment “great”
 * User can then click on “Submit review” to submit their review. They are then redirected to the tasks page and see a confirmation, i.e. “Form Submitted!”, of their review being successful submitted. 
