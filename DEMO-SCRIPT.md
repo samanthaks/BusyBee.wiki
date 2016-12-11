@@ -51,8 +51,6 @@ The task requester, in this case user2, must now confirm task completion.  From 
 
 Dennis:
 
-Dennis:
-
 
  A user can leave a feedback by:
 
