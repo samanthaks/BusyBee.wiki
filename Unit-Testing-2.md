@@ -1,5 +1,5 @@
 ## Completed Tests Second Iteration
-## /user/ - profiles
+## user profiles
 * valid view 
 * invalid view
 
