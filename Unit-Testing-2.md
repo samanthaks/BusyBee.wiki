@@ -2,6 +2,7 @@
 ## user profiles
 * valid view 
 * invalid view
+* not logged in view
 
 ## delete task 
 * check if delete button present (for author)
